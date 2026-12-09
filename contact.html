@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Suchithra, Digital Marketer</title>
+<meta name="description" content="Get in touch with Suchithra for SEO, Meta Ads, social media, creative design and website management projects.">
+<link rel="icon" type="image/png" href="asset/image/favicon.png">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="asset/css/style.css">
+<link rel="stylesheet" href="asset/css/contact.css">
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,700,500,400&f[]=satoshi@400,500,700&f[]=caveat@500&display=swap" rel="stylesheet">
+</head>
+<body class="page-contact">
+
+<div class="progress"></div>
+<div class="cursor"></div>
+<div id="site-header"></div>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="p-hero ct-hero">
+  <div class="wrap">
+    <div>
+      <p class="crumbs"><a href="index.html">Home</a> / Contact</p>
+      <p class="eyebrow">CONTACT</p>
+      <h1>Let's build something <em>that grows.</em></h1>
+      <p class="lead">Have a project, a question or just want to say hello? Send me a message and I'll get back to you.</p>
+    </div>
+    <div class="p-stage">
+      <div class="av" data-av="you" data-near="hii" data-greet="Let's talk!" data-greet-pose="hii">
+        <img class="av-img" src="asset/image/avatar/you.png" alt="Illustration of Suchithra">
+        <span class="av-bubble"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DETAILS + FORM ============ -->
+<section class="wrap sec">
+  <div class="ct-grid">
+
+    <aside class="ct-info reveal">
+      <h2 class="div">Get in touch</h2>
+      <p class="muted">Choose whichever way is easiest for you.</p>
+
+      <ul class="ct-list">
+        <li>
+          <a class="ct-card" href="mailto:suchithra.0427@gmail.com">
+            <i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i>
+            <span><small>Email</small>suchithra.0427@gmail.com</span>
+          </a>
+        </li>
+        <li>
+          <a class="ct-card" href="tel:+918825690489">
+            <i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></i>
+            <span><small>Phone</small>+91 88256 90489</span>
+          </a>
+        </li>
+        <li>
+          <a class="ct-card" href="https://www.linkedin.com/in/suchithra-digital-marketer/" target="_blank" rel="noopener noreferrer">
+            <i><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.5v.01M12 17v-6m0 3a3 3 0 0 1 6 0v3"/></svg></i>
+            <span><small>LinkedIn</small>Suchithra, Digital Marketer</span>
+          </a>
+        </li>
+        <li>
+          <div class="ct-card">
+            <i><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></i>
+            <span><small>Location</small>Chennai, India</span>
+          </div>
+        </li>
+      </ul>
+
+      <button type="button" class="ct-copy" id="ctCopy">Copy email address</button>
+    </aside>
+
+    <div class="card paper ct-formcard reveal">
+      <h2>Send a message</h2>
+      <form id="ctForm" novalidate>
+
+        <div class="ct-row">
+          <div class="ct-field">
+            <label for="ctName">Your name <b>*</b></label>
+            <input id="ctName" name="name" type="text" autocomplete="name" placeholder="Your full name">
+            <span class="ct-err" aria-live="polite"></span>
+          </div>
+          <div class="ct-field">
+            <label for="ctEmail">Email <b>*</b></label>
+            <input id="ctEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+            <span class="ct-err" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="ct-row">
+          <div class="ct-field">
+            <label for="ctPhone">Phone <small>(optional)</small></label>
+            <input id="ctPhone" name="phone" type="tel" autocomplete="tel" placeholder="+91 ...">
+            <span class="ct-err" aria-live="polite"></span>
+          </div>
+          <div class="ct-field">
+            <label for="ctService">I'm interested in</label>
+            <select id="ctService" name="service">
+              <option value="">Choose a service</option>
+              <option>SEO and organic growth</option>
+              <option>Meta Ads / paid campaigns</option>
+              <option>Social media marketing</option>
+              <option>Creative design and video</option>
+              <option>Website management</option>
+              <option>Analytics and strategy</option>
+              <option>Something else</option>
+            </select>
+            <span class="ct-err" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="ct-field">
+          <label for="ctMsg">Message <b>*</b></label>
+          <textarea id="ctMsg" name="message" rows="6" placeholder="Tell me a little about your project or goals"></textarea>
+          <span class="ct-err" aria-live="polite"></span>
+        </div>
+
+        <div class="ct-actions">
+          <button type="submit" class="btn magnetic">Send message →</button>
+          <p class="ct-status" id="ctStatus" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="script.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>

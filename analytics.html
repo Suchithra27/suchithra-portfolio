@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Data Analysis &amp; Optimization | Suchithra</title>
+<meta name="description" content="Data analysis and optimization with GA4, Google Search Console, YouTube Analytics and Pinterest Analytics.">
+<link rel="icon" type="image/png" href="asset/image/favicon.png">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="asset/css/style.css">
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');
+try{d.dataset.theme=localStorage.getItem('theme')||'light'}catch(e){}
+setTimeout(function(){if(!d.classList.contains('alive'))d.classList.add('failsafe')},4000)})();
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20v-8M11 20V5M17 20v-6M2 20h20"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8" stroke-dasharray="3.2 2.2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5a3 3 0 0 1 0 6M18 14.8c1.8.6 3 2.2 3 4.7"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6Z"/><path d="M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-report" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.5 5 2.5-5 2.5Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M11 8.5c2.4-.5 4 .9 3.6 3-.3 1.7-1.4 2.5-2.4 2.3-.9-.2-1-1.2-.6-2.4.5-1.5.9-2.4-.1-2.7-1-.3-1.8.7-1.8 1.9M11 11.5 9.6 17"/></symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24"><path d="M4 11a8 8 0 0 1 14-4l2 2M20 13a8 8 0 0 1-14 4l-2-2"/><path d="M20 4v5h-5M4 20v-5h5"/></symbol>
+</defs></svg>
+
+<div class="progress"></div>
+<div class="cursor"></div>
+<div id="site-header"></div>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="p-hero an-hero">
+  <img class="deco sh-branch d-sway" src="asset/image/Home/tall-botanical-branch.png" alt="">
+  <div class="wrap">
+    <div>
+      <p class="crumbs"><a href="index.html">Home</a> / <a href="projects.html">Portfolio</a> / Data Analysis</p>
+      <p class="eyebrow">DATA ANALYSIS &amp; OPTIMIZATION <i></i></p>
+      <h1 class="reveal">Numbers That Tell a Story.<br>Decisions That <em>Grow.</em></h1>
+      <p class="lead reveal">I turn GA4, Search Console, YouTube and Pinterest data into clear insights, then use them to improve content, campaigns and results.</p>
+      <div class="row reveal">
+        <a href="#reports" class="btn magnetic">View My Reports →</a>
+        <a href="#contact" class="link">Work With Me ⊙</a>
+      </div>
+      <div class="chips reveal">
+        <span><i><svg class="ic"><use href="#i-chart"/></svg></i>GA4</span>
+        <span><i><svg class="ic"><use href="#i-search"/></svg></i>Search Console</span>
+        <span><i><svg class="ic"><use href="#i-play"/></svg></i>YouTube</span>
+        <span><i><svg class="ic"><use href="#i-pin"/></svg></i>Pinterest</span>
+      </div>
+    </div>
+
+     <div class="seo-stage reveal">
+  <div class="seo-frame">
+    <video class="hero-video seo-vid" src="asset/video/analytics.mp4"
+           autoplay muted loop playsinline preload="metadata"
+           aria-label="Suchithra working on SEO"></video>
+  </div>
+</section>
+
+<!-- ================= WHAT I ANALYZE ================= -->
+<section class="band">
+  <div class="wrap seo-split">
+    <div class="reveal">
+      <p class="eyebrow">WHAT I ANALYZE <i></i></p>
+      <h2 class="big">Every Number<br>Has a Reason</h2>
+      <p class="muted">I set up tracking, read the data and find what is working and what is not, so every improvement is based on proof, not guesses.</p>
+      <p class="script">Track · Measure · Improve <img class="heart" src="asset/image/Home/heart.png" alt=""></p>
+    </div>
+    <div class="s-grid">
+      <article class="s-card tilt reveal"><i class="s-ic"><svg class="ic"><use href="#i-gear"/></svg></i><h3>Tracking Setup</h3><p>GA4 events, conversions and tag setup so nothing goes unmeasured.</p></article>
+      <article class="s-card tilt reveal"><i class="s-ic"><svg class="ic"><use href="#i-chart"/></svg></i><h3>Traffic Analysis</h3><p>Where visitors come from and which channels bring real results.</p></article>
+      <article class="s-card tilt reveal"><i class="s-ic"><svg class="ic"><use href="#i-users"/></svg></i><h3>Audience Insights</h3><p>Who your audience is, what they watch, pin and click.</p></article>
+      <article class="s-card tilt reveal"><i class="s-ic"><svg class="ic"><use href="#i-doc"/></svg></i><h3>Content Performance</h3><p>Which pages, videos and pins perform, and which need work.</p></article>
+      <article class="s-card tilt reveal"><i class="s-ic"><svg class="ic"><use href="#i-search"/></svg></i><h3>Search Performance</h3><p>Queries, clicks, impressions and rankings from Search Console.</p></article>
+      <article class="s-card tilt reveal"><i class="s-ic"><svg class="ic"><use href="#i-report"/></svg></i><h3>Clear Reporting</h3><p>Simple monthly reports with the next actions to take.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REPORTS (tabs) ================= -->
+<section class="wrap sec" id="reports">
+  <div class="head reveal">
+    <div>
+      <p class="eyebrow">REAL REPORTS <i></i></p>
+      <h2 class="big">Analytics I Work With</h2>
+      <p class="muted">Pick a platform to see the reports and the insights I pull from them. Click any screenshot to view it full size.</p>
+    </div>
+    <div class="av g-av" data-av="show" data-near="hii" data-react="happy,smart,cool" data-greet="Pick a platform!" data-greet-pose="show">
+      <img class="av-img" src="asset/image/avatar/show.png" alt="">
+      <span class="av-bubble"></span>
+    </div>
+  </div>
+
+  <div class="ptabs reveal" role="tablist">
+    <button class="on" type="button" data-tab="ga4"><svg class="ic"><use href="#i-chart"/></svg>GA4</button>
+    <button type="button" data-tab="gsc"><svg class="ic"><use href="#i-search"/></svg>Search Console</button>
+    <!-- <button type="button" data-tab="youtube"><svg class="ic"><use href="#i-play"/></svg>YouTube</button> -->
+    <button type="button" data-tab="pinterest"><svg class="ic"><use href="#i-pin"/></svg>Pinterest</button>
+  </div>
+
+  <!-- GA4 -->
+  <div class="rpanel on" id="ga4">
+    <div class="rinfo card paper">
+      <h3>Google Analytics 4</h3>
+      <p>Website traffic, user behavior and conversions, tracked from the first visit to the final action.</p>
+      <ul class="ticks">
+        <li>Users, sessions and engagement rate</li>
+        <li>Traffic sources and top landing pages</li>
+        <li>Conversion and event tracking</li>
+      </ul>
+    </div>
+    <div class="rshots">
+  <figure class="rep"><div class="rep-img imgbox" data-miss="analytics/ga4-1"><img src="asset/image/analytics/analytics-1.png" alt="GA4 report 1"></div><figcaption><span>01</span>India Dits</figcaption></figure>
+  <figure class="rep"><div class="rep-img imgbox" data-miss="analytics/ga4-2"><img src="asset/image/analytics/analytics-2.png" alt="GA4 report 2"></div><figcaption><span>02</span>IDProperties</figcaption></figure>
+  <figure class="rep"><div class="rep-img imgbox" data-miss="analytics/ga4-3"><img src="asset/image/analytics/analytics-3.png" alt="GA4 report 3"></div><figcaption><span>03</span>Coin Dits</figcaption></figure>
+</div>
+  </div>
+
+  <!-- GSC -->
+  <div class="rpanel" id="gsc">
+    <div class="rinfo card paper">
+      <h3>Google Search Console</h3>
+      <p>How the website performs in Google Search: what people search for and which pages they click.</p>
+      <ul class="ticks">
+        <li>Clicks, impressions, CTR and average position</li>
+        <li>Top queries and top pages</li>
+        <li>Indexing and crawl issues</li>
+      </ul>
+    </div>
+    <div class="rshots">
+  <figure class="rep"><div class="rep-img imgbox" data-miss="analytics/gsc-1"><img src="asset/image/analytics/may.jpeg" alt="Search Console report 1"></div><figcaption><span>01</span>May Performance</figcaption></figure>
+  <figure class="rep"><div class="rep-img imgbox" data-miss="analytics/gsc-2"><img src="asset/image/analytics/june.jpeg" alt="Search Console report 2"></div><figcaption><span>02</span>June Performance</figcaption></figure>
+  <figure class="rep"><div class="rep-img imgbox" data-miss="analytics/gsc-3"><img src="asset/image/analytics/july.jpeg" alt="Search Console report 3"></div><figcaption><span>03</span>July Performance</figcaption></figure>
+</div>
+  </div>
+
+  <!-- YouTube -->
+  <!-- <div class="rpanel" id="youtube">
+    <div class="rinfo card paper">
+      <h3>YouTube Analytics</h3>
+      <p>Video performance, audience retention and channel growth, so each new video is better than the last.</p>
+      <ul class="ticks">
+        <li>Views, watch time and subscribers</li>
+        <li>Audience retention and traffic sources</li>
+        <li>Top videos and audience demographics</li>
+      </ul>
+    </div>
+   <div class="rshots">
+  <figure class="rep"><div class="rep-img imgbox" data-miss="analytics/youtube-1"><img data-base="asset/image/analytics/youtube-1" alt="YouTube analytics 1"></div><figcaption><span>01</span>Channel overview</figcaption></figure>
+  <figure class="rep"><div class="rep-img imgbox" data-miss="analytics/youtube-2"><img data-base="asset/image/analytics/youtube-2" alt="YouTube analytics 2"></div><figcaption><span>02</span>Audience retention</figcaption></figure>
+  <figure class="rep"><div class="rep-img imgbox" data-miss="analytics/youtube-3"><img data-base="asset/image/analytics/youtube-3" alt="YouTube analytics 3"></div><figcaption><span>03</span>Reach &amp; audience</figcaption></figure>
+</div>
+  </div> -->
+
+  <!-- Pinterest -->
+  <div class="rpanel" id="pinterest">
+    <div class="rinfo card paper">
+      <h3>Pinterest Analytics</h3>
+      <p>Pin and board performance, showing which ideas get saved and which bring visitors to the website.</p>
+      <ul class="ticks">
+        <li>Impressions, saves and outbound clicks</li>
+        <li>Top pins and top boards</li>
+        <li>Audience interests and engagement</li>
+      </ul>
+    </div>
+   <div class="rshots">
+  <figure class="rep"><div class="rep-img imgbox" data-miss="analytics/pinterest-1"><img src="asset/image/analytics/1.jpeg" alt="Pinterest analytics 1"></div><figcaption><span></span>Account overview</figcaption></figure>
+  <figure class="rep"><div class="rep-img imgbox" data-miss="analytics/pinterest-2"><img src="asset/image/analytics/2.jpeg" alt="Pinterest analytics 2"></div><figcaption><span></span>Account overview</figcaption></figure>
+  <figure class="rep"><div class="rep-img imgbox" data-miss="analytics/pinterest-3"><img src="asset/image/analytics/3.jpeg" alt="Pinterest analytics 3"></div><figcaption><span></span>Account overview</figcaption></figure>
+</div>
+  </div>
+</section>
+
+<!-- ================= LOOP ================= -->
+<section class="band alt">
+  <div class="wrap">
+    <div class="sec-h reveal"><p class="eyebrow">HOW I OPTIMIZE <i></i></p><h2 class="big">From Data to Decisions</h2></div>
+    <div class="steps">
+      <article class="step reveal"><em>01</em><h3>Measure</h3><p>Set up tracking and collect clean data from every platform.</p></article>
+      <article class="step reveal"><em>02</em><h3>Analyze</h3><p>Find patterns, wins, drop-offs and the reasons behind them.</p></article>
+      <article class="step reveal"><em>03</em><h3>Optimize</h3><p>Improve content, pages, campaigns and targeting based on proof.</p></article>
+      <article class="step reveal"><em>04</em><h3>Report</h3><p>Share clear results and the next actions, every month.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NUMBERS ================= -->
+<section class="wrap sec">
+  <div class="head reveal">
+    <div>
+      <p class="eyebrow">THE NUMBERS <i></i></p>
+      <h2 class="big">Insights That Pay Off</h2>
+    </div>
+    <p class="script">Data Drives Growth <img class="heart" src="asset/image/Home/heart.png" alt=""></p>
+  </div>
+  <!-- replace these placeholder numbers and labels with your real ones -->
+  <div class="card pb stat-strip reveal">
+    <div><span class="num"><b data-count="4">0</b></span><small>Platforms Tracked</small></div>
+    <div><span class="num"><b data-count="30">0</b>+</span><small>Reports Delivered</small></div>
+    <div><span class="num"><b data-count="25">0</b>%</span><small>Average Traffic Lift</small></div>
+    <div><span class="num"><b data-count="100">0</b>%</span><small>Data-Backed Decisions</small></div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="wrap sec reveal" id="contact">
+  <div class="cta-band">
+    <div>
+      <p class="eyebrow">LET'S GET STARTED <i></i></p>
+      <h2>Ready to Make Data-Driven Decisions?</h2>
+      <p>Share your goals and I'll turn your analytics into a clear plan that grows your traffic, audience and sales.</p>
+      <a href="mailto:suchithra@gmail.com" class="btn ghost magnetic">Get In Touch →</a>
+      <p class="script cta-note">Good Data Brings Good Decisions <img class="heart" src="asset/image/Home/heart.png" alt=""></p>
+    </div>
+    <div class="av" data-av="you" data-near="hii" data-react="happy,show,selfi,shy" data-greet="Let's talk!" data-greet-pose="happy">
+      <img class="av-img" src="asset/image/avatar/you.png" alt="Suchithra">
+      <span class="av-bubble"></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+<script src="script.js"></script>
+<script src="analytics.js"></script>
+</body>
+</html>
